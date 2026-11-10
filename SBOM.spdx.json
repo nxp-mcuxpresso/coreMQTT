@@ -2,20 +2,20 @@
   "SPDXID": "SPDXRef-DOCUMENT",
   "spdxVersion": "SPDX-2.3",
   "creationInfo": {
-    "created": "2026-04-16T08:24:04Z",
+    "created": "2026-11-10T02:43:17Z",
     "creators": [
       "Organization: NXP"
     ],
-    "licenseListVersion": "3.26"
+    "licenseListVersion": "3.28"
   },
-  "name": "coremqtt-v26.06.00",
+  "name": "coremqtt-v26.12.00",
   "dataLicense": "CC0-1.0",
-  "documentNamespace": "https://nxp.com/spdx/487e35fe-0fac-43e5-9b60-82fa86a02b43",
+  "documentNamespace": "https://nxp.com/spdx/3497b336-c7d2-418d-a99f-b7bea5628300",
   "packages": [
     {
-      "SPDXID": "SPDXRef-package-487e35fe-0fac-43e5-9b60-82fa86a02b43",
+      "SPDXID": "SPDXRef-package-3497b336-c7d2-418d-a99f-b7bea5628300",
       "name": "coremqtt",
-      "versionInfo": "v26.06.00",
+      "versionInfo": "v26.12.00",
       "licenseConcluded": "(BSD-3-Clause)",
       "licenseDeclared": "(BSD-3-Clause)",
       "downloadLocation": "https://github.com/nxp-mcuxpresso/coremqtt",
@@ -29,7 +29,7 @@
     {
       "spdxElementId": "SPDXRef-DOCUMENT",
       "relationshipType": "DESCRIBES",
-      "relatedSpdxElement": "SPDXRef-package-487e35fe-0fac-43e5-9b60-82fa86a02b43"
+      "relatedSpdxElement": "SPDXRef-package-3497b336-c7d2-418d-a99f-b7bea5628300"
     }
   ]
 }
